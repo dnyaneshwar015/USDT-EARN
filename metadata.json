@@ -1,0 +1,6 @@
+{
+  "name": "USDT_EARN",
+  "description": "Premium cryptocurrency earning and trading dashboard with USDT BEP-20 deposits, daily mining simulator, referral rewards, market tickers, and comprehensive admin ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,177 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_master",
+      "fullName": "Master Administrator",
+      "username": "admin",
+      "email": "nacount884@gmail.com",
+      "passwordHash": "h_1af5de53_YWRtaW4xMjM0NTY=",
+      "referralCode": "ADMINVIP",
+      "balance": 5000,
+      "principalBalance": 10000,
+      "availableEarnings": 450,
+      "todayEarnings": 150,
+      "totalEarnings": 3200,
+      "referralEarnings": 250,
+      "totalDeposited": 10000,
+      "totalWithdrawn": 1500,
+      "pendingWithdrawal": 0,
+      "miningActive": true,
+      "miningHashRate": 950.4,
+      "lastMiningClaim": "2026-08-15T10:05:21.649Z",
+      "status": "active",
+      "role": "admin",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "createdAt": "2026-06-16T10:05:21.649Z"
+    },
+    {
+      "id": "usr_demo_trader",
+      "fullName": "Alex Vance",
+      "username": "cryptovance",
+      "email": "trader@usdtearn.com",
+      "passwordHash": "h_65dd1df_dHJhZGVyMTIz",
+      "referralCode": "USDT998",
+      "referredBy": "ADMINVIP",
+      "balance": 245.5,
+      "principalBalance": 1000,
+      "availableEarnings": 35.8,
+      "todayEarnings": 15,
+      "totalEarnings": 215.4,
+      "referralEarnings": 6,
+      "totalDeposited": 1000,
+      "totalWithdrawn": 100,
+      "pendingWithdrawal": 0,
+      "miningActive": true,
+      "miningHashRate": 485.2,
+      "lastMiningClaim": "2026-08-14T22:05:21.650Z",
+      "status": "active",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+      "createdAt": "2026-08-01T10:05:21.650Z"
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep_demo_1000",
+      "userId": "usr_demo_trader",
+      "username": "cryptovance",
+      "amount": 1000,
+      "txHash": "0x8f2d659a8c13b194d3e8e19c3b88939c3e9811568280ccac89ef6340248c8b12",
+      "network": "BNB Smart Chain (BEP-20)",
+      "token": "USDT",
+      "receiverAddress": "0x5B2E036ECF16Bd698CBbc5Da820099868280CcAc",
+      "senderAddress": "0x37a89b41829e1c278912c9842a19b8849c991823",
+      "status": "confirmed",
+      "blockNumber": 39824192,
+      "confirmations": 45,
+      "verifiedAt": "2026-08-01T10:05:21.650Z",
+      "createdAt": "2026-08-01T10:05:21.650Z",
+      "notes": "Initial principal deposit via BEP-20"
+    }
+  ],
+  "withdrawals": [],
+  "transactions": [
+    {
+      "id": "tx_dep_1",
+      "userId": "usr_demo_trader",
+      "username": "cryptovance",
+      "type": "deposit",
+      "amount": 1000,
+      "status": "completed",
+      "description": "USDT BEP-20 Principal Deposit",
+      "txHash": "0x8f2d659a8c13b194d3e8e19c3b88939c3e9811568280ccac89ef6340248c8b12",
+      "timestamp": "2026-08-01T10:05:21.650Z"
+    },
+    {
+      "id": "tx_earn_1",
+      "userId": "usr_demo_trader",
+      "username": "cryptovance",
+      "type": "earning",
+      "amount": 15,
+      "status": "completed",
+      "description": "Daily Yield Allocation (1.5% of $1,000)",
+      "timestamp": "2026-08-14T10:05:21.650Z"
+    },
+    {
+      "id": "tx_ref_1",
+      "userId": "usr_demo_trader",
+      "username": "cryptovance",
+      "type": "referral",
+      "amount": 0.5,
+      "status": "completed",
+      "description": "Referral reward: User signup under USDT998",
+      "timestamp": "2026-08-12T10:05:21.650Z"
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq_1",
+      "userId": "usr_demo_trader",
+      "username": "cryptovance",
+      "email": "trader@usdtearn.com",
+      "subject": "Inquiry regarding BEP-20 block confirmations",
+      "category": "Deposit",
+      "message": "Hello, how many network confirmations are needed on BNB Smart Chain before the USDT reflects in my principal balance?",
+      "status": "resolved",
+      "replies": [
+        {
+          "id": "rep_1",
+          "sender": "admin",
+          "senderName": "USDT_EARN Support",
+          "message": "Hello Alex! Deposits require 15 network confirmations on the BNB Smart Chain (BEP-20). Once confirmed, your balance is updated automatically within seconds.",
+          "timestamp": "2026-08-02T10:05:21.650Z"
+        }
+      ],
+      "createdAt": "2026-08-01T10:05:21.650Z",
+      "updatedAt": "2026-08-02T10:05:21.650Z"
+    }
+  ],
+  "referrals": [
+    {
+      "id": "ref_1",
+      "referrerId": "usr_demo_trader",
+      "referredUserId": "usr_sub_1",
+      "referredUsername": "cryptonewbie",
+      "rewardAmount": 0.5,
+      "qualified": true,
+      "qualificationReason": "Completed email verification & active mining",
+      "createdAt": "2026-08-12T10:05:21.650Z"
+    },
+    {
+      "id": "ref_2",
+      "referrerId": "usr_demo_trader",
+      "referredUserId": "usr_sub_2",
+      "referredUsername": "forexking",
+      "rewardAmount": 0.5,
+      "qualified": true,
+      "qualificationReason": "Active account with valid deposit activity",
+      "createdAt": "2026-08-10T10:05:21.650Z"
+    }
+  ],
+  "systemSettings": {
+    "referralReward": 0.5,
+    "dailyEarningRate": 1.5,
+    "dailyWithdrawalLimit": 1.5,
+    "minDeposit": 10,
+    "minWithdrawal": 10,
+    "withdrawalFee": 1,
+    "requiredConfirmations": 15,
+    "depositStatus": "active",
+    "maintenanceMode": false,
+    "receivingAddress": "0x5B2E036ECF16Bd698CBbc5Da820099868280CcAc",
+    "tokenContract": "0x55d398326f99059fF775485246999027B3197955",
+    "networkName": "BNB Smart Chain (BEP-20)"
+  },
+  "auditLogs": [],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "usr_demo_trader",
+      "title": "Welcome to USDT_EARN",
+      "message": "Your account is active. Deposit USDT (BEP-20) to start daily yield mining.",
+      "type": "system",
+      "read": true,
+      "timestamp": "2026-08-01T10:05:21.650Z"
+    }
+  ]
+}
